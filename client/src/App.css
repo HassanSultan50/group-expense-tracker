@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+#root {
+  margin: 0;
+  text-align: center;
+}
+body {
+  font-family: "DM Sans", "Inter", sans-serif;
+  background-color: white;
+  color: #111;
+  box-sizing: border-box;
+}
