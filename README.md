@@ -1,4 +1,4 @@
-# Group Expense Tracker
+# Self-Describing Hypermedia REST API with Schema-Driven React Client
 
 A full-stack application for tracking and splitting shared expenses within groups — think "who owes whom" for roommates, trips, and shared budgets. It pairs a hypermedia-driven REST API (Flask) with a React single-page client.
 
